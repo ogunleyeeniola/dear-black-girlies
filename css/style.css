@@ -1,0 +1,33 @@
+.banner h1 {
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif ;
+    background-color: rgb(114, 114, 207);
+    color: black;
+    text-align: center;
+    text-decoration: double;
+}
+.banner p  {
+    font-size: 20px;
+    color: rgb(114, 114, 160);
+    font-family: cursive;
+    padding: 10px;
+}
+
+/* .banner-img:hover  {
+    width: 10%;
+    height: 10%;
+    margin:0px 0px;
+    padding: 0px 0px;
+    cursor: pointer;
+    /* background-color: white; */
+/* } */ */
+
+.collections h3{
+    background-color: rgb(101, 101, 155);
+    text-align: center;
+    
+}
+
+.body {
+    background-color:rgb(223, 217, 192) ;
+}
